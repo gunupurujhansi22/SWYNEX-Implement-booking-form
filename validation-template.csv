@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Valid booking should be confirmed,Booking confirmed with booking ID,PASS,12-booking-form-validation.png; 13-booking-confirmation.png; 14-my-bookings.png
+T02,Missing input,Empty required field should show validation error,Required field validation message displayed,PASS,15-missing-input-validation.png
+T03,Invalid phone number,Phone number with fewer than 10 digits should be rejected,Please match the requested format,PASS,16-invalid-phone-validation.png
